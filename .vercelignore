@@ -1,0 +1,26 @@
+# Development files
+node_modules/
+.env
+.env.test
+*.log
+
+# Test files
+test-*.ts
+test-*.js
+
+# Documentation
+*.md
+!README.md
+
+# Project context
+project_context/
+
+# Git
+.git/
+.gitignore
+
+# Scripts
+start-dev.sh
+
+# Note: .vercelignore is in repo root but Vercel Root Directory is set to "frontend/"
+# So this file doesn't apply to frontend builds
